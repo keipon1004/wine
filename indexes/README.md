@@ -6,7 +6,7 @@
 
 | 国 | 地域 |
 |----|------|
-| フランス | [ボルドー](regions/france/bordeaux.md) · [ブルゴーニュ](regions/france/burgundy.md) · [シャンパーニュ](regions/france/champagne.md) · [リュリー](regions/france/rully.md) · [ジュラ](regions/france/jura.md) |
+| フランス | [ボルドー](regions/france/bordeaux.md) · [ブルゴーニュ](regions/france/burgundy.md) · [シャンパーニュ](regions/france/champagne.md) · [リュリー](regions/france/rully.md) · [ジュラ](regions/france/jura.md) · [アルザス](regions/france/alsace.md) |
 | イタリア | [マルチェ](regions/italy/marche.md) · [バルテッリーナ](regions/italy/valtellina.md) |
 | 日本 | [山梨](regions/japan/yamanashi.md) |
 
@@ -15,6 +15,7 @@
 - [ピノ・ノワール](grapes/pinot-noir.md)
 - [ピノ・ムニエ](grapes/pinot-meunier.md)
 - [シャルドネ](grapes/chardonnay.md)
+- [ピノ・グリ](grapes/pinot-gris.md)
 - [ヴェルディッキオ](grapes/verdicchio.md)
 - [ネッビオーロ](grapes/nebbiolo.md)
 - [メルロー](grapes/merlot.md)

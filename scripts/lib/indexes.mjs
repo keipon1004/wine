@@ -73,6 +73,15 @@ const REGION_LABELS = {
     mdPath: "indexes/regions/france/jura.md",
     matchTerms: ["ジュラ", "jura", "アルボワ", "arbois"],
   },
+  "indexes/regions/france/alsace.md": {
+    id: "alsace",
+    label: "アルザス",
+    country: "フランス",
+    kind: "region",
+    webPath: "regions/france/alsace.html",
+    mdPath: "indexes/regions/france/alsace.md",
+    matchTerms: ["アルザス", "alsace", "Rangen", "ランゲン", "タン", "Thann"],
+  },
 };
 
 const GRAPE_LABELS = {
@@ -118,6 +127,14 @@ const GRAPE_LABELS = {
     webPath: "grapes/nebbiolo.html",
     mdPath: "indexes/grapes/nebbiolo.md",
     matchTerms: ["ネッビオーロ", "nebbiolo", "キアヴェンナスカ", "chiavennasca"],
+  },
+  "indexes/grapes/pinot-gris.md": {
+    id: "pinot-gris",
+    label: "ピノ・グリ",
+    kind: "grape",
+    webPath: "grapes/pinot-gris.html",
+    mdPath: "indexes/grapes/pinot-gris.md",
+    matchTerms: ["ピノ・グリ", "ピノグリ", "pinot gris"],
   },
 };
 

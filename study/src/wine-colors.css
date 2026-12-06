@@ -1,0 +1,52 @@
+/* 公式トークンの色だけを差し替える。余白・文字サイズ・部品の形は変えない。 */
+:root {
+  --color-primitive-blue-50: #f8efe9;
+  --color-primitive-blue-100: #f3e0d6;
+  --color-primitive-blue-200: #e7cbb8;
+  --color-primitive-blue-300: #d7aa96;
+  --color-primitive-blue-400: #c48474;
+  --color-primitive-blue-500: #a85d58;
+  --color-primitive-blue-600: #8d3f45;
+  --color-primitive-blue-700: #722f37;
+  --color-primitive-blue-800: #5c2430;
+  --color-primitive-blue-900: #4a1c28;
+  --color-primitive-blue-1000: #3a1520;
+  --color-primitive-blue-1100: #2a0f16;
+  --color-primitive-blue-1200: #1c0a10;
+
+  --color-primitive-light-blue-50: #fbf6ee;
+  --color-primitive-light-blue-100: #f6eadc;
+  --color-primitive-light-blue-200: #edd8c4;
+  --color-primitive-light-blue-300: #e0c2a8;
+  --color-primitive-light-blue-400: #c9967a;
+  --color-primitive-light-blue-500: #b47862;
+  --color-primitive-light-blue-600: #9a5a4c;
+  --color-primitive-light-blue-700: #7d403c;
+  --color-primitive-light-blue-800: #642f30;
+  --color-primitive-light-blue-900: #4a1c28;
+  --color-primitive-light-blue-1000: #3a1520;
+  --color-primitive-light-blue-1100: #2a0f16;
+  --color-primitive-light-blue-1200: #1c0a10;
+
+  --color-primitive-magenta-900: #3a1520;
+
+  --color-neutral-white: #fbf6ee;
+  --color-neutral-solid-gray-50: #f4eadb;
+  --color-neutral-solid-gray-100: #e8dcc8;
+  --color-neutral-solid-gray-200: #d7c6ad;
+  --color-neutral-solid-gray-300: #c0ab8e;
+  --color-neutral-solid-gray-400: #a48c70;
+  --color-neutral-solid-gray-420: #9a8268;
+  --color-neutral-solid-gray-500: #7a6550;
+  --color-neutral-solid-gray-536: #705c48;
+  --color-neutral-solid-gray-600: #5c4b3a;
+  --color-neutral-solid-gray-700: #433628;
+  --color-neutral-solid-gray-800: #2e251c;
+  --color-neutral-solid-gray-900: #1c1612;
+}
+
+body {
+  margin: 0;
+  background: var(--color-neutral-solid-gray-50);
+  color: var(--color-neutral-solid-gray-900);
+}

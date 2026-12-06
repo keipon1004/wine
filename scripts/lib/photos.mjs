@@ -92,7 +92,7 @@ export function renderPhotoDetail(record, base) {
     if (p.photoExists && p.photoWebPath) {
       const src = url(base, p.photoWebPath);
       figures.push(`<figure class="log-photo">
-      <img src="${escapeHtml(src)}" alt="${alt}" width="640" loading="lazy" decoding="async">
+      <img src="${escapeHtml(src)}" alt="${alt}" loading="lazy" decoding="async">
     </figure>`);
     } else {
       missing.push(p.photoField);

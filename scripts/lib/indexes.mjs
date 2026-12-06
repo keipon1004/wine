@@ -64,6 +64,15 @@ const REGION_LABELS = {
     mdPath: "indexes/regions/italy/valtellina.md",
     matchTerms: ["バルテッリーナ", "valtellina", "ヴァルテッリーナ", "ロンバルディア"],
   },
+  "indexes/regions/italy/veneto.md": {
+    id: "veneto",
+    label: "ヴェネト",
+    country: "イタリア",
+    kind: "region",
+    webPath: "regions/italy/veneto.html",
+    mdPath: "indexes/regions/italy/veneto.md",
+    matchTerms: ["ヴェネト", "veneto", "プロセッコ", "prosecco"],
+  },
   "indexes/regions/france/jura.md": {
     id: "jura",
     label: "ジュラ",
@@ -136,12 +145,33 @@ const GRAPE_LABELS = {
     mdPath: "indexes/grapes/pinot-gris.md",
     matchTerms: ["ピノ・グリ", "ピノグリ", "pinot gris"],
   },
+  "indexes/grapes/glera.md": {
+    id: "glera",
+    label: "グレラ",
+    kind: "grape",
+    webPath: "grapes/glera.html",
+    mdPath: "indexes/grapes/glera.md",
+    matchTerms: ["グレラ", "glera", "プロセッコ"],
+  },
+};
+
+const TYPE_LABELS = {
+  "indexes/types/sparkling.md": {
+    id: "sparkling",
+    label: "スパークリング",
+    country: "スタイル",
+    kind: "type",
+    webPath: "types/sparkling.html",
+    mdPath: "indexes/types/sparkling.md",
+    matchTerms: ["スパークリング", "sparkling", "シャンパーニュ", "champagne", "プロセッコ", "prosecco", "extra", "brut"],
+  },
 };
 
 export function listIndexPages() {
   const regions = Object.values(REGION_LABELS);
   const grapes = Object.values(GRAPE_LABELS);
-  return { regions, grapes };
+  const types = Object.values(TYPE_LABELS);
+  return { regions, grapes, types };
 }
 
 export function readIndexMarkdown(relPath) {
@@ -150,7 +180,7 @@ export function readIndexMarkdown(relPath) {
 }
 
 export function indexMetaByRel(relPath) {
-  return REGION_LABELS[relPath] ?? GRAPE_LABELS[relPath] ?? null;
+  return REGION_LABELS[relPath] ?? GRAPE_LABELS[relPath] ?? TYPE_LABELS[relPath] ?? null;
 }
 
 /** Parse markdown table rows with optional log links */

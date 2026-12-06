@@ -5,6 +5,7 @@ const NAV = [
   { href: "logs/index.html", label: "記録" },
   { href: "regions/index.html", label: "地域" },
   { href: "grapes/index.html", label: "品種" },
+  { href: "types/index.html", label: "スタイル" },
   { href: "about.html", label: "About" },
 ];
 

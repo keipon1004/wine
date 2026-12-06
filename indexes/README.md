@@ -7,7 +7,7 @@
 | 国 | 地域 |
 |----|------|
 | フランス | [ボルドー](regions/france/bordeaux.md) · [ブルゴーニュ](regions/france/burgundy.md) · [シャンパーニュ](regions/france/champagne.md) · [リュリー](regions/france/rully.md) · [ジュラ](regions/france/jura.md) · [アルザス](regions/france/alsace.md) |
-| イタリア | [マルチェ](regions/italy/marche.md) · [バルテッリーナ](regions/italy/valtellina.md) |
+| イタリア | [マルチェ](regions/italy/marche.md) · [バルテッリーナ](regions/italy/valtellina.md) · [ヴェネト](regions/italy/veneto.md) |
 | 日本 | [山梨](regions/japan/yamanashi.md) |
 
 ## 品種
@@ -19,6 +19,11 @@
 - [ヴェルディッキオ](grapes/verdicchio.md)
 - [ネッビオーロ](grapes/nebbiolo.md)
 - [メルロー](grapes/merlot.md)
+- [グレラ](grapes/glera.md)
+
+## スタイル・タイプ
+
+- [スパークリング](types/sparkling.md)
 
 ## 記録（年別）
 

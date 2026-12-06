@@ -33,6 +33,7 @@ function mdRelToWebPath(mdRel) {
   // Published site flattens index entries to /regions and /grapes
   if (p.startsWith("indexes/regions/")) p = p.replace(/^indexes\//, "");
   if (p.startsWith("indexes/grapes/")) p = p.replace(/^indexes\//, "");
+  if (p.startsWith("indexes/types/")) p = p.replace(/^indexes\//, "");
   if (p.startsWith("indexes/logs/")) p = p.replace(/^indexes\//, "");
   return p;
 }

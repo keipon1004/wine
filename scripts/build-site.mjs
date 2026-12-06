@@ -306,7 +306,13 @@ function renderIndexDetail(meta, md, logLinks, base) {
 
   const body = `
     <h1 class="page-title">${escapeHtml(meta.label)}</h1>
-    <p class="page-intro">${escapeHtml(meta.country ? `${meta.country} · 地域インデックス` : "品種インデックス")}</p>
+    <p class="page-intro">${escapeHtml(
+      meta.kind === "type"
+        ? "スタイル・タイプインデックス"
+        : meta.country && meta.country !== "スタイル"
+          ? `${meta.country} · 地域インデックス`
+          : "品種インデックス"
+    )}</p>
     <section class="prose" style="margin-bottom:1.5rem">${prose}</section>
     <h2 class="page-title" style="font-size:1.25rem">記録一覧</h2>
     ${linkRows}`;
@@ -341,7 +347,7 @@ function main() {
   copyFile("site/assets/css/main.css", "assets/css/main.css");
   copyFile("site/assets/js/browse.js", "assets/js/browse.js");
 
-  const { regions, grapes } = listIndexPages();
+  const { regions, grapes, types } = listIndexPages();
   const { records, byRel } = buildLogs();
 
   writePage("index.html", renderHome({ records, regions, grapes }));
@@ -389,6 +395,24 @@ function main() {
     const md = readIndexMarkdown(meta.mdPath);
     const links = parseIndexLogLinks(md, byRel);
     writePage(meta.webPath, renderIndexDetail(meta, md, links, BASE));
+  }
+
+  if (types.length > 0) {
+    writePage(
+      "types/index.html",
+      renderIndexListing(
+        "スタイル・タイプ",
+        "スパークリングなど、スタイル別のリンク集です。",
+        types,
+        BASE,
+        "type"
+      )
+    );
+    for (const meta of types) {
+      const md = readIndexMarkdown(meta.mdPath);
+      const links = parseIndexLogLinks(md, byRel);
+      writePage(meta.webPath, renderIndexDetail(meta, md, links, BASE));
+    }
   }
 
   copyLogPhotosToDist(records, OUT);

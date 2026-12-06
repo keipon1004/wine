@@ -21,11 +21,14 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
   margin: 0;
   min-height: 100vh;
+  overflow-x: clip;
+  max-width: 100%;
   font-family: var(--font-sans);
   font-size: 1rem;
   line-height: 1.7;
@@ -45,15 +48,29 @@ a:hover {
 
 .skip-link {
   position: absolute;
-  left: -9999px;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
   top: 0;
+  left: 0;
   background: var(--accent);
   color: #fff;
-  padding: 0.5rem 1rem;
   z-index: 100;
 }
 
 .skip-link:focus {
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0.5rem 1rem;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
   left: 1rem;
   top: 1rem;
 }
@@ -108,6 +125,8 @@ a:hover {
 
 .site-main {
   max-width: var(--max);
+  width: 100%;
+  min-width: 0;
   margin: 0 auto;
   padding: 2rem 1.25rem 4rem;
 }
@@ -313,26 +332,73 @@ a:hover {
   border-bottom: 1px solid var(--border);
   padding: 0.55rem 0.35rem;
   text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.prose a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.prose p,
+.prose li,
+.log-block.prose p,
+.log-block.prose li,
+.log-block.prose ul {
+  overflow-wrap: anywhere;
+}
+
+.prose pre,
+.prose code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+.prose pre {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.prose table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.prose img {
+  max-width: 100%;
+  height: auto;
 }
 
 .log-sheet {
   display: grid;
   gap: 1rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .log-sheet__head {
   margin-bottom: 0.5rem;
 }
 
+.log-sheet__head {
+  min-width: 0;
+  max-width: 100%;
+}
+
 .log-sheet__title {
   font-family: var(--font-serif);
   font-size: clamp(1.6rem, 3vw, 2.1rem);
   margin: 0 0 0.35rem;
+  overflow-wrap: anywhere;
 }
 
 .log-sheet__sub {
   color: var(--text-muted);
   margin: 0;
+  overflow-wrap: anywhere;
 }
 
 .dl-grid {
@@ -367,7 +433,11 @@ a:hover {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 1.1rem 1.2rem;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
+
 
 .log-block h2 {
   font-family: var(--font-serif);
@@ -454,6 +524,11 @@ a:hover {
 
 .log-list__body {
   min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.log-list__link strong {
+  overflow-wrap: anywhere;
 }
 
 .log-photo {
@@ -462,13 +537,19 @@ a:hover {
 }
 
 .log-photo img {
-  width: 100%;
-  height: auto;
   display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
   border-radius: var(--radius);
   border: 1px solid var(--border);
   box-shadow: var(--shadow);
   background: #ebe3db;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 .log-photo-missing {
@@ -491,5 +572,34 @@ a:hover {
   .site-header__inner {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .site-nav {
+    width: 100%;
+    gap: 0.35rem 0.65rem;
+  }
+
+  .site-nav__link {
+    font-size: 0.85rem;
+  }
+
+  .site-main {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .prose,
+  .log-block {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .page-title {
+    overflow-wrap: anywhere;
+  }
+
+  .prose a,
+  .log-block.prose a {
+    word-break: break-all;
   }
 }

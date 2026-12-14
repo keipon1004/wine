@@ -24,6 +24,7 @@
 ## スタイル・タイプ
 
 - [スパークリング](types/sparkling.md)
+- [赤](types/red.md)
 
 ## 記録（年別）
 

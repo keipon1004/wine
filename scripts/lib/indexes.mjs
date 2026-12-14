@@ -165,6 +165,15 @@ const TYPE_LABELS = {
     mdPath: "indexes/types/sparkling.md",
     matchTerms: ["スパークリング", "sparkling", "シャンパーニュ", "champagne", "プロセッコ", "prosecco", "extra", "brut"],
   },
+  "indexes/types/red.md": {
+    id: "red",
+    label: "赤",
+    country: "スタイル",
+    kind: "type",
+    webPath: "types/red.html",
+    mdPath: "indexes/types/red.md",
+    matchTerms: ["赤", "red", "ピノ・ノワール", "pinot noir"],
+  },
 };
 
 export function listIndexPages() {

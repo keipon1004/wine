@@ -7,7 +7,7 @@
 
 | 飲んだ日 | ワイン | 記録 |
 |----------|--------|------|
-| （まだ記録なし） | | |
+| 2026-12-14 | Pommard Premier Cru Les Epenots 1999 | [記録](../../logs/2026/2026-12-14_Domaine-Parent_Pommard-Les-Epenots.md) |
 
 ## メモ
 

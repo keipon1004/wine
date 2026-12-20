@@ -8,6 +8,7 @@
 |----|------|
 | フランス | [ボルドー](regions/france/bordeaux.md) · [ブルゴーニュ](regions/france/burgundy.md) · [シャンパーニュ](regions/france/champagne.md) · [リュリー](regions/france/rully.md) · [ジュラ](regions/france/jura.md) · [アルザス](regions/france/alsace.md) |
 | イタリア | [マルチェ](regions/italy/marche.md) · [バルテッリーナ](regions/italy/valtellina.md) · [ヴェネト](regions/italy/veneto.md) |
+| ポルトガル | [ドウロ](regions/portugal/douro.md) |
 | 日本 | [山梨](regions/japan/yamanashi.md) |
 
 ## 品種
@@ -20,6 +21,8 @@
 - [ネッビオーロ](grapes/nebbiolo.md)
 - [メルロー](grapes/merlot.md)
 - [グレラ](grapes/glera.md)
+- [トウリガ・ナショナル](grapes/touriga-nacional.md)
+- [トウリガ・フランカ](grapes/touriga-franca.md)
 
 ## スタイル・タイプ
 

@@ -91,6 +91,15 @@ const REGION_LABELS = {
     mdPath: "indexes/regions/france/alsace.md",
     matchTerms: ["アルザス", "alsace", "Rangen", "ランゲン", "タン", "Thann"],
   },
+  "indexes/regions/portugal/douro.md": {
+    id: "douro",
+    label: "ドウロ",
+    country: "ポルトガル",
+    kind: "region",
+    webPath: "regions/portugal/douro.html",
+    mdPath: "indexes/regions/portugal/douro.md",
+    matchTerms: ["ドウロ", "douro", "ポルトガル", "portugal", "Duas Quintas"],
+  },
 };
 
 const GRAPE_LABELS = {
@@ -152,6 +161,22 @@ const GRAPE_LABELS = {
     webPath: "grapes/glera.html",
     mdPath: "indexes/grapes/glera.md",
     matchTerms: ["グレラ", "glera", "プロセッコ"],
+  },
+  "indexes/grapes/touriga-nacional.md": {
+    id: "touriga-nacional",
+    label: "トウリガ・ナショナル",
+    kind: "grape",
+    webPath: "grapes/touriga-nacional.html",
+    mdPath: "indexes/grapes/touriga-nacional.md",
+    matchTerms: ["トウリガ・ナショナル", "トウリガナショナル", "Touriga Nacional"],
+  },
+  "indexes/grapes/touriga-franca.md": {
+    id: "touriga-franca",
+    label: "トウリガ・フランカ",
+    kind: "grape",
+    webPath: "grapes/touriga-franca.html",
+    mdPath: "indexes/grapes/touriga-franca.md",
+    matchTerms: ["トウリガ・フランカ", "トウリガフランカ", "Touriga Franca"],
   },
 };
 

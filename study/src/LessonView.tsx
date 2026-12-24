@@ -171,46 +171,17 @@ export function LessonView({
 }
 
 function RecallHide({ item, open, onOpen }: { item: RecallItem; open: boolean; onOpen: (next: boolean) => void }) {
-  if (item.kind === "card") {
-    return (
-      <details className="dads-disclosure">
-        <summary className="dads-disclosure__summary" data-testid="reveal">
-          <DisclosureIcon />
-          {item.prompt}
-        </summary>
-        <div className="dads-disclosure__content">
-          <p data-testid="answer">{item.answer}</p>
-        </div>
-      </details>
-    );
-  }
   return (
-    <div className="stack">
-      <p className="cloze">
-        <span>{open ? item.before : clip(item.before, "end")}</span>
-        {open ? <strong data-testid="answer">{item.answer}</strong> : null}
-        <button
-          type="button"
-          className="dads-button"
-          data-size="sm"
-          data-type={open ? "text" : "outline"}
-          data-testid="reveal"
-          aria-expanded={open}
-          onClick={() => onOpen(!open)}
-        >
-          {open ? "隠す" : "開く"}
-        </button>
-        <span>{open ? item.after : clip(item.after, "start")}</span>
-      </p>
-    </div>
+    <details className="dads-disclosure" open={open} onToggle={(event) => onOpen(event.currentTarget.open)}>
+      <summary className="dads-disclosure__summary" data-testid="reveal">
+        <DisclosureIcon />
+        {item.prompt}
+      </summary>
+      <div className="dads-disclosure__content">
+        <p data-testid="answer">{item.answer}</p>
+      </div>
+    </details>
   );
-}
-
-function clip(text: string, edge: "start" | "end"): string {
-  const limit = 18;
-  const trimmed = text.trim();
-  if (trimmed.length <= limit) return trimmed;
-  return edge === "end" ? `…${trimmed.slice(-limit)}` : `${trimmed.slice(0, limit)}…`;
 }
 
 function RecallSolve({
@@ -230,24 +201,16 @@ function RecallSolve({
   onPick: (value: string) => void;
   onMark: (mark: Mark) => void;
 }) {
-  const label = item.kind === "cloze" ? "穴埋め" : item.kind === "card" ? "用語" : "確認";
+  const label = item.kind === "check" ? "確認" : "問題";
   return (
     <article className="check">
       <p>
         <span className="dads-chip-label" data-style="outlined" data-color="gray">
           {label}
         </span>
+        <span> {item.section}</span>
       </p>
-      <p>{item.section}</p>
-      {item.kind === "cloze" ? (
-        <p>
-          {clip(item.before, "end")}
-          <strong>＿＿＿</strong>
-          {clip(item.after, "start")}
-        </p>
-      ) : (
-        <p>{item.prompt}</p>
-      )}
+      <p>{item.prompt}</p>
       {item.choices ? (
         <div className="choices" role="radiogroup" aria-label="選択肢">
           {item.choices.map((choice) => (
